@@ -345,8 +345,16 @@ Verify what a build will actually see with:
   submission needs every one `COMPLETE`. The app's `contentRightsDeclaration`
   is `USES_THIRD_PARTY_CONTENT`.
 
-  **Queued for 1.0.1:** the "Invite a friend" text no longer says "beta"
-  (`mobile/src/services/share.ts`) — committed, not yet in a build.
+  **1.0.1 / build 13** was submitted for review 2026-11-28: the invite text
+  without "beta", subtitle "Things to Do Tonight", and new keywords (the old
+  set had no "new york"/"manhattan"/"brooklyn"). Subtitle and keywords can
+  only change with a new version.
+
+  **`403 FORBIDDEN.REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED`** on every API
+  call means Apple has an updated agreement waiting for Donnie (Account
+  Holder) at developer.apple.com/account or App Store Connect → Business.
+  It is not a key problem. After accepting, access took ~10 minutes to
+  return.
 - **Add to Calendar needs no calendar permission.** It goes through
   `expo-calendar`'s `createEventInCalendarAsync`, the system event editor, so
   there is no `requestCalendarPermissionsAsync`, no privacy-manifest change
