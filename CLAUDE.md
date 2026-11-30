@@ -345,7 +345,7 @@ Verify what a build will actually see with:
   submission needs every one `COMPLETE`. The app's `contentRightsDeclaration`
   is `USES_THIRD_PARTY_CONTENT`.
 
-  **1.0.1 / build 13** was submitted for review 2026-11-28: the invite text
+  **1.0.1 / build 13** was released 2026-11-29: the invite text
   without "beta", subtitle "Things to Do Tonight", and new keywords (the old
   set had no "new york"/"manhattan"/"brooklyn"). Subtitle and keywords can
   only change with a new version.
