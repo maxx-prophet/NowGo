@@ -38,8 +38,8 @@ one list.
 - A Tomorrow tab, for when tonight is winding down
 - Surprise Me: picks something starting soon that you can still make
 
-It's free, iPhone only, NYC only. It's been in beta with friends since the
-summer and went live on the App Store this week.
+It's free, iPhone only, NYC only. It was in beta with friends from the
+summer and went live on the App Store in November.
 
 https://apps.apple.com/us/app/nowgo-nyc/id6797667109
 
